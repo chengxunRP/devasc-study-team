@@ -1,0 +1,3 @@
+I am learning how to use Devnet
+I am beginning to understand git
+This text was added while in feature1
